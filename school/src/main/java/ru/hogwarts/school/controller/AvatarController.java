@@ -44,6 +44,7 @@ public class AvatarController {
         return ResponseEntity.status(HttpStatus.OK).headers(headers).body(avatar.getData());
     }
 
+
     @GetMapping(value = "/{id}/avatar")
     public void downloadAvatar(@PathVariable Long id, javax.servlet.http.HttpServletResponse response) throws IOException {
         Avatar avatar = avatarService.findAvatar(id);

@@ -73,6 +73,7 @@ public class StudentServiceImpl implements StudentService {
         Student student = findStudent(studentId);
 
 
+
         String avatarsDir = new String();
         Path filePath = Path.of(avatarsDir, studentId + "." + getExtension(file.getOriginalFilename()));
         Files.createDirectories(filePath.getParent());
