@@ -1,6 +1,7 @@
 package ru.hogwarts.school.model;
 
 
+
 import java.util.Arrays;
 import java.util.Objects;
 import javax.persistence.Entity;
